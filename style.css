@@ -1,0 +1,37 @@
+#email {
+    padding: 50px;
+    width: 500px;
+    border: 2px solid rgb(233, 157, 172);
+    box-sizing: border-box;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+#confidential{
+    display: inline-block;
+    padding: 10px;
+    margin-left: 10px;
+    border: solid 5px crimson;
+    transform: rotate(-30deg) translateY(60px);
+    color: red;
+    font-weight: bolder;
+    font-size: 1.5em;
+}
+
+#top-secret{
+    display: inline-block;
+    padding: 10px;
+    margin-left: 10px;
+    border: solid 4px crimson;
+    transform: rotate(15deg) translateY(255px) translateX(155px)    ;
+    color: red;
+    font-weight: bolder;
+    font-size: 1.5em;
+
+}
+
+.blurred {
+    filter: blur(3px);
+}
